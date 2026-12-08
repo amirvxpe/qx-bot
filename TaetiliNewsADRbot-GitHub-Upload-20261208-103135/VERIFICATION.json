@@ -1,0 +1,37 @@
+{
+  "python": "3.14.7",
+  "platform": "Windows",
+  "versions": {
+    "Telethon": "1.46.0",
+    "python-telegram-bot": "22.8",
+    "httpx": "0.28.1",
+    "pydantic": "2.14.4",
+    "pytest": "9.2.0",
+    "ruff": "0.17.6"
+  },
+  "checks": [
+    {
+      "command": "-m ruff check bot scripts tests",
+      "exit_code": 0,
+      "output": "All checks passed!",
+      "stderr": ""
+    },
+    {
+      "command": "-m pytest -q",
+      "exit_code": 0,
+      "output": "..................................................s.s................... [ 53%]\n...............................................................          [100%]\n133 passed, 2 skipped in 9.13s",
+      "stderr": ""
+    },
+    {
+      "command": "-m compileall -q bot scripts tests",
+      "exit_code": 0,
+      "output": "",
+      "stderr": ""
+    }
+  ],
+  "credential_scan_files_with_matches": [],
+  "live_telegram_tested": false,
+  "live_ai_tested": false,
+  "docker_build_tested": false,
+  "live_linux_systemd_tested": false
+}
