@@ -1,0 +1,7 @@
+python-telegram-bot>=22.5,<23
+Telethon>=1.42,<2
+httpx>=0.28,<0.29
+pydantic>=2.10,<3
+python-dotenv>=1.0,<2
+jdatetime>=5.2,<6
+tzdata>=2025.1
